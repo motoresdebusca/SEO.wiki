@@ -1,0 +1,2 @@
+Otimização para o Web Site do ## Hotel Chalet Monet na Granja Vianna, Cotia São Paulo para a primeira página do google orgânico por [Motores de Busca](https://github.com/motoresdebusca)
+[Hotel Chalet Monet](https://motoresdebusca.com.br/cases/hotel-na-granja-vianna-cotia-sao-paulo-hotel-chalet-monet)
